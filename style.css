@@ -1,0 +1,32 @@
+:root{--ink:#292B30;--muted:#5B6068;--line:#EDEEF0;--accent:#10B981;--cta:#047857;--cta-h:#065F46;--soft:#F7F8F9}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65;display:flex;flex-direction:column;min-height:100vh}
+a{color:var(--cta)}
+.wrap{width:100%;max-width:960px;margin:0 auto;padding:0 1.25rem}
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap,footer.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem}
+header.site .wrap{padding-top:1rem;padding-bottom:1rem}
+.logo{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none}
+.mark{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:rgba(16,185,129,.1)}
+.word{font-size:17px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+nav a{margin-left:1.25rem;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover,nav a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:6px}
+.hero{background:var(--soft);border-bottom:1px solid var(--line);padding:4rem 0 3.5rem}
+.hero h1{font-size:2.6rem;line-height:1.15;letter-spacing:-.02em;margin:0 0 1rem;max-width:20ch}
+.lead{font-size:1.15rem;color:var(--muted);max-width:60ch;margin:0 0 1.5rem}
+.btn{display:inline-block;background:var(--cta);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.4rem;border-radius:12px}
+.btn:hover{background:var(--cta-h)}
+main{flex:1;padding-top:2.5rem;padding-bottom:3rem}
+main>h1{font-size:2rem;line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.4rem;margin:2.25rem 0 .75rem}
+h3{font-size:1.05rem;margin:.6rem 0 .3rem}
+main>h1+p,main p,main li{max-width:70ch}
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.cards li.card{max-width:none;border:1px solid var(--line);border-radius:16px;padding:1.25rem;background:#fff}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.note{color:var(--muted);margin-top:1.25rem}
+.placeholder{color:var(--muted);font-style:italic}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+footer.site .wrap{padding-top:1.25rem;padding-bottom:2rem}
+footer.site p{margin:0}
+@media(max-width:600px){.hero{padding:2.5rem 0}.hero h1{font-size:1.9rem}nav a{margin:0 1rem 0 0}}
